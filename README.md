@@ -11,7 +11,7 @@ Upstream contributor to **runc** and the **Docker CLI**.
 **[Zero-downtime Pulumi → Terraform migration on AWS](https://github.com/captainmo1/pulumi-to-terraform-migration)**
 I moved a live AWS system (ALB → Graviton ASG → RDS PostgreSQL) from Pulumi to Terraform in four waves while it served traffic, and nothing was recreated.
 
-| | |
+| Measured | Result |
 |---|---|
 | Resources adopted, same IDs and creation timestamps | **41 / 42** |
 | Server-side 5xx under constant load | **0** in 146,992 requests |
