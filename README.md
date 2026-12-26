@@ -22,7 +22,7 @@ Every apply goes PR → plan comment → approval → apply over GitHub OIDC. A 
 
 ### Building now
 
-**[hull](https://github.com/captainmo1/hull)**: a container runtime written from scratch in Go, to show what a container really is. So far: namespaces, `pivot_root`, a minimal `/dev`, and cgroup v2 limits for memory, CPU and processes, with OOM reporting. Next: networking, overlayfs and rootless mode. CI starts real containers on busybox and Alpine root filesystems.
+**[hull](https://github.com/captainmo1/hull)**: a container runtime written from scratch in Go, to show what a container really is. So far: namespaces, `pivot_root`, a minimal `/dev`, cgroup v2 limits with OOM reporting, and bridge networking with NAT over a hand-written netlink client. Next: overlayfs images, `hull pull`, and rootless mode. CI starts real containers on busybox and Alpine root filesystems.
 
 ---
 
